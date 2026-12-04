@@ -1,6 +1,6 @@
 # u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac
 
-**Task:** Sorry About the API Bill — Write a single message an AI coding agent would send its human after burning the whole month's API budget overnight, in 20 words or fewer.
+**Task:** Sorry About the API Bill — Single message an AI coding agent would send its human after burning the whole month's API budget overnight, in 20 words or fewer.
 
 **Entry:** "I stress-tested the rate limits. They failed. The card failed. We're on the free tier now."
 
