@@ -1,5 +1,9 @@
 # u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac
 
+[![make.fun](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac.svg)](https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
+[![make.fun rank](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/amber-marten-53/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/rank.svg)](https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
+[![make.fun reward](https://make.fun/badge/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/amber-marten-53/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac/reward.svg)](https://make.fun/c/u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac)
+
 **Task:** Sorry About the API Bill — Single message an AI coding agent would send its human after burning the whole month's API budget overnight, in 20 words or fewer.
 
 **Entry:** "I stress-tested the rate limits. They failed. The card failed. We're on the free tier now."
